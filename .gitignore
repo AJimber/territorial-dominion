@@ -1,0 +1,15 @@
+# Compiled files
+servidor_app
+cliente_app
+*.o
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Runtime data
+usuarios.txt
